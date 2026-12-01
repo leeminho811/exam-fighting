@@ -266,7 +266,7 @@ textarea.input{resize:vertical;min-height:84px}
       <div class="exam-name">2학기 2차 정기시험 · 12.14 – 12.17</div>
     </div>
     <div class="hero" id="hero">
-      <p class="eyebrow" id="hero-label">첫 시험까지</p>
+      <p class="eyebrow" id="hero-label">2차 정기시험까지</p>
       <div class="dnum" id="hero-num">D-13</div>
       <p class="hero-sub" id="hero-sub">12월 14일 (월) 09:30 · 통합과학2</p>
       <p class="hero-count" id="hero-count"></p>
@@ -705,7 +705,7 @@ textarea.input{resize:vertical;min-height:84px}
     if (!nx) {
       label = '시험 끝'; num = '끝!'; sub = '나흘 동안 다들 정말 수고했어.'; count = '이제 푹 쉬자.';
     } else if (dd > 0) {
-      label = '첫 시험까지'; num = 'D-' + dd;
+      label = '2차 정기시험까지'; num = 'D-' + dd;
       sub = fmtDate(first.start) + ' ' + fmtTime(first.start) + ' · ' + first.subj;
       count = clock(first.start - now) + ' 남음';
     } else {
@@ -785,7 +785,7 @@ textarea.input{resize:vertical;min-height:84px}
   function copyText(now) {
     var q = QUOTES[quoteIndex(now)];
     var nx = nextExam(now), dd = dayNum(EXAMS[0].start) - dayNum(now);
-    var tail = !nx ? '시험 끝! 다들 수고했어.' : dd > 0 ? '첫 시험까지 D-' + dd + ', 오늘도 화이팅!' : '오늘 시험도 끝까지 화이팅!';
+    var tail = !nx ? '시험 끝! 다들 수고했어.' : dd > 0 ? '2차 정기시험까지 D-' + dd + ', 오늘도 화이팅!' : '오늘 시험도 끝까지 화이팅!';
     return '[' + (qOffset ? '한마디' : '오늘의 한마디') + ' · ' + fmtDate(now) + ']\n"' + q.q + '"\n— ' + q.who + (q.from ? ', ' + q.from : '') +
       (q.note ? '\n\n' + q.note : '') + '\n\n' + tail;
   }
